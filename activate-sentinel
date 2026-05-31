@@ -1,0 +1,9 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+PORT_VALUE="${1:-${PORT:-8000}}"
+
+export PORT="$PORT_VALUE"
+export SENTINEL_WEAVE=1
+
+exec python3 app.py
